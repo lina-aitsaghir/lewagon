@@ -1,0 +1,21 @@
+.banner {
+  background-image: linear-gradient(rgba(60, 40, 40, 0.25), rgba(60, 40, 40, 0.25)), url("../../images/seb.jpeg");
+  background-size: cover;
+  background-position: center;
+  padding: 140px 0;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 72px;
+  margin-bottom: 10px;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 28px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  opacity: 0.95;
+  margin-bottom: 30px;
+}
